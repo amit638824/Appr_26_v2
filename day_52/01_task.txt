@@ -1,1 +1,52 @@
+🚨 IMPORTANT NOTICE – DAY 51 TASK COMPLETION
 
+All students are strictly instructed to complete the entire Day 51 task
+properly. Do not skip any task or leave any functionality incomplete.
+
+IMPORTANT GUIDELINES
+
+1.  Complete every task mentioned in the given task sheet.
+2.  Implement proper validation for every form using the validation
+    approach required by the task.
+3.  Apply all applicable validations, including:
+    -   Required field validation.
+    -   Minimum and maximum length validation.
+    -   Proper Regex validation.
+    -   Email, mobile number, and other format validations.
+    -   Correct data type validation.
+    -   Number and range validation wherever applicable.
+4.  Display clear, individual validation error messages below every
+    input field.
+5.  Highlight invalid input fields appropriately.
+6.  Prevent form submission if any validation error exists.
+7.  Integrate APIs properly using Axios wherever required.
+8.  Display appropriate success and error notifications using React
+    Toastify wherever required.
+9.  Fetch and display all records properly in a Bootstrap table wherever
+    required.
+10. Handle empty data and API errors properly.
+11. Ensure all CRUD APIs work correctly as mentioned in the task sheet.
+12. Test every functionality properly before considering the task
+    complete.
+
+VERY IMPORTANT
+
+-   Completing the task without proper validation will not be considered
+    complete.
+-   Do not use incomplete or dummy validation.
+-   Every input field must have appropriate validation according to its
+    data type and requirements.
+-   Check invalid inputs and relevant edge cases.
+-   Ensure that frontend validation and backend API functionality work
+    correctly.
+-   Do not leave buttons, forms, API calls, or other required
+    functionality unfinished.
+
+FINAL INSTRUCTION
+
+Complete the whole task with proper coding practices, full validation,
+and successful API testing. Focus on code quality, accuracy, and
+functionality rather than just completing the UI.
+
+Incomplete work or missing validation will not be accepted. Take this
+task seriously and complete it properly.
