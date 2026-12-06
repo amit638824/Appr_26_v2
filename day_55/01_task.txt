@@ -1,1 +1,398 @@
+# IMPORTANT INSTRUCTIONS – FULL-STACK PROJECT DEVELOPMENT
 
+**Project:** 10 Full-Stack Form Validation Projects
+
+**Technology:** React.js, Bootstrap 5, React Hook Form, Yup, Node.js, Express.js and MongoDB.
+
+## 1. UI Design Requirements
+
+1. Every project must have a completely different and unique UI design.
+2. Do not copy the same dashboard layout, sidebar design, navbar, colors, or form design across all 10 projects.
+3. Use a professional and modern design according to the project's purpose.
+4. Choose different color combinations, typography, icons, layouts, and component styles.
+5. Design a proper responsive interface for desktop, tablet, and mobile.
+6. Use suitable icons and images wherever required.
+7. Maintain proper spacing, alignment, shadows, borders, and hover effects.
+8. Forms must have a professional appearance with properly aligned labels, inputs, dropdowns, buttons, and validation messages.
+9. Use attractive dashboard cards, tables, filters, search bars, and navigation.
+10. Do not use plain HTML forms or basic unstyled tables.
+
+## 2. Different UI Layouts
+
+Use different design approaches for each project:
+
+- **Task 01 – Student Management:** Modern educational dashboard with blue and white colors.
+- **Task 02 – Employee Management:** Professional corporate dashboard with dark blue and grey colors.
+- **Task 03 – User Authentication:** Modern login and signup interface with split-screen design.
+- **Task 04 – Job Application:** Professional recruitment portal with a step-by-step application form.
+- **Task 05 – Product Management:** E-commerce admin dashboard with product cards and inventory tables.
+- **Task 06 – Hospital Management:** Clean medical dashboard with green and white colors.
+- **Task 07 – Hotel Booking:** Premium hotel reservation interface with elegant colors and booking cards.
+- **Task 08 – Course Enrollment:** Modern educational portal with course cards and enrollment forms.
+- **Task 09 – Customer and Order Management:** E-commerce dashboard with order tracking and address management.
+- **Task 10 – Complete Employee Management:** Advanced enterprise dashboard with multiple navigation modules and analytics.
+
+## 3. Sidebar and Navigation Requirements
+
+Every dashboard-based project must have:
+
+- Unique sidebar design.
+- Different navigation icons.
+- Working navigation links.
+- Active menu highlighting.
+- Collapsible sidebar where appropriate.
+- Top navbar with page title.
+- User profile section.
+- Notifications icon.
+- Logout functionality wherever authentication is implemented.
+
+The sidebar design should match the project's theme.
+
+## 4. Form Development Requirements
+
+Every form must include:
+
+- Proper field labels and placeholders.
+- Required field validation.
+- Minimum and maximum character validation.
+- Email validation.
+- Mobile number validation.
+- Number and date validation.
+- Dropdown validation.
+- Checkbox and radio button validation.
+- Password strength validation wherever applicable.
+- File upload validation wherever applicable.
+- Custom error messages.
+- Success notifications after submission.
+
+Use React Hook Form and Yup for frontend validation.
+
+## 5. Full-Stack Requirements
+
+Every project must have:
+
+**Frontend**
+- React.js
+- React Router DOM
+- Bootstrap 5
+- React Hook Form
+- Yup
+- Axios
+
+**Backend**
+- Node.js
+- Express.js
+- MongoDB
+- Mongoose
+
+All submitted form data must be sent through APIs and stored in MongoDB after successful backend validation.
+
+## 6. CRUD Functionality
+
+Every project must implement:
+
+- Create – Add new records.
+- Read – Display records in tables or cards.
+- Update – Edit existing records.
+- Delete – Remove records with confirmation.
+
+Also implement search, filtering, pagination, and proper API error handling wherever applicable.
+
+## 7. Important UI Restrictions
+
+- Do not use the same UI template for every project.
+- Do not repeat the same sidebar and navbar design.
+- Do not use only one color combination across all projects.
+- Do not leave buttons or navigation links non-functional.
+- Do not display dummy data as actual database records.
+- Do not skip mobile responsiveness.
+- Do not ignore frontend or backend validation.
+
+## 8. Final Submission Requirements
+
+Students must submit:
+
+1. All 10 completed full-stack projects.
+2. Different UI designs for all projects.
+3. Working frontend and backend.
+4. MongoDB database integration.
+5. Complete CRUD operations.
+6. Screenshots of dashboards and forms.
+7. Screenshots showing validation errors.
+8. API testing screenshots from Postman.
+9. GitHub repository links.
+
+**FINAL INSTRUCTION:**
+
+Your objective is not just to create 10 forms. Your objective is to develop 10 different professional full-stack web applications. Each project must have its own visual identity, unique UI layout, complete form validation, functional navigation, backend APIs, MongoDB integration, and working CRUD operations.
+
+**Quality, functionality, responsiveness, and UI creativity will be considered during evaluation.**
+
+OBJECTIVE
+
+Create 10 professional admin dashboard projects. Each project must
+contain: - Sidebar with working navigation - Top navbar - Dashboard
+statistics cards - Add/Edit form - Complete frontend form validation -
+Backend validation - MongoDB integration - Data table with CRUD
+operations - Search and filters - Success and error notifications -
+Responsive design
+
+COMMON VALIDATION REQUIREMENTS
+
+1.  Required field validation.
+2.  Minimum and maximum length validation.
+3.  Valid email format.
+4.  Mobile number validation (exactly 10 digits where specified).
+5.  Numeric range and integer validation.
+6.  Date validation and date comparisons.
+7.  Required dropdown selection.
+8.  Checkbox and multiple-selection validation.
+9.  Password strength and confirm-password matching where applicable.
+10. File type and file size validation where applicable.
+11. Unique-field checks against MongoDB.
+12. Backend must independently validate every submitted request.
+13. Display clear error messages beside the relevant fields.
+14. Do not save invalid data to MongoDB.
+
+============================================================ TASK 01:
+STUDENT REGISTRATION FORM
+============================================================
+
+Sidebar: Dashboard, Add Student, Student List, Courses, Reports,
+Settings.
+
+Form fields and validation: 1. Full Name - Required, 3-30 characters,
+letters and spaces. 2. Email - Required, valid email, unique. 3.
+Mobile - Required, exactly 10 digits. 4. Date of Birth - Required, valid
+date, age 16-60. 5. Gender - Required dropdown. 6. Course - Required
+dropdown. 7. Qualification - Required. 8. PIN Code - Exactly 6 digits.
+9. Address - Required, 10-200 characters. 10. Profile Image - JPG/PNG,
+maximum 2 MB. 11. Terms & Conditions - Must be checked.
+
+Extra functionality: - Add, edit and delete students. - Search
+students. - Display students in a table. - Filter students by course.
+
+============================================================ TASK 02:
+EMPLOYEE REGISTRATION FORM
+============================================================
+
+Sidebar: Dashboard, Add Employee, Employee List, Departments,
+Attendance, Salary.
+
+Form fields and validation: 1. Employee Name - Required, 3-40
+characters. 2. Email - Valid email, unique. 3. Mobile - Exactly 10
+digits. 4. Employee ID - Required, unique. 5. Department - Required
+dropdown. 6. Designation - Required, 2-40 characters. 7. Salary -
+Positive number, 5,000-5,00,000. 8. Joining Date - Required, valid date.
+9. Experience - 0-40 years. 10. Gender - Required. 11. Skills - Select
+at least 2 skills. 12. Address - Required, minimum 10 characters.
+
+Extra functionality: - Department-wise employee filtering. - Employee
+search. - Salary statistics. - Full CRUD operations.
+
+============================================================ TASK 03:
+USER SIGNUP AND LOGIN FORM
+============================================================
+
+Sidebar: Dashboard, Users, Add User, User List, Roles, Settings.
+
+Form fields and validation: 1. Full Name - Required, 3-30 characters. 2.
+Email - Required, valid email, unique. 3. Username - 4-15 characters,
+letters and numbers. 4. Password - Minimum 8 characters. 5. Confirm
+Password - Must match password. 6. Mobile - Exactly 10 digits. 7. Role -
+Required dropdown. 8. Gender - Required. 9. Terms - Required checkbox.
+
+Password rules: - At least one uppercase letter. - At least one
+lowercase letter. - At least one number. - At least one special
+character.
+
+Extra functionality: - Secure password hashing on the backend. - Login
+and logout. - Protected routes. - User management. - Never store
+plain-text passwords.
+
+============================================================ TASK 04:
+JOB APPLICATION FORM
+============================================================
+
+Sidebar: Dashboard, Add Application, Applicants, Job Vacancies,
+Shortlisted, Reports.
+
+Form fields and validation: 1. Applicant Name - Required, 3-40
+characters. 2. Email - Valid email. 3. Phone - Exactly 10 digits. 4.
+Position - Required dropdown. 5. Qualification - Required. 6.
+Experience - 0-40 years. 7. Skills - Minimum 2 selections. 8. Expected
+Salary - Positive number. 9. Resume - PDF only, maximum 5 MB. 10.
+Portfolio URL - Valid URL, optional. 11. Cover Letter - 50-500
+characters.
+
+Extra functionality: - Application status management. - Search
+applicants. - Filter by job position. - View applicant details.
+
+============================================================ TASK 05:
+PRODUCT MANAGEMENT FORM
+============================================================
+
+Sidebar: Dashboard, Add Product, Product List, Categories, Inventory,
+Orders.
+
+Form fields and validation: 1. Product Name - Required, 3-60 characters.
+2. Product Code - Required, unique. 3. Category - Required dropdown. 4.
+Brand - Required. 5. Price - Positive number. 6. Discount - 0-90%. 7.
+Quantity - Integer, minimum 0. 8. Description - 20-500 characters. 9.
+Product Image - JPG/PNG/WebP, maximum 3 MB. 10. Product Status -
+Active/Inactive. 11. Manufacture Date - Valid date. 12. Expiry Date -
+After manufacture date, if applicable.
+
+Extra functionality: - Calculate discounted price automatically. -
+Manage stock. - Search and filter products. - Show low-stock products.
+
+============================================================ TASK 06:
+HOSPITAL PATIENT REGISTRATION FORM
+============================================================
+
+Sidebar: Dashboard, Add Patient, Patients, Doctors, Appointments,
+Billing.
+
+Form fields and validation: 1. Patient Name - Required, 3-40 characters.
+2. Email - Valid email. 3. Mobile - Exactly 10 digits. 4. Age - 0-120.
+5. Gender - Required. 6. Blood Group - Required dropdown. 7.
+Department - Required. 8. Doctor - Required. 9. Appointment Date - Today
+or future date. 10. Symptoms - 10-300 characters. 11. Emergency
+Contact - Exactly 10 digits. 12. Address - Required, minimum 10
+characters.
+
+Extra functionality: - Doctor-wise patient records. - Appointment
+management. - Search patients. - Appointment status updates.
+
+============================================================ TASK 07:
+HOTEL ROOM BOOKING FORM
+============================================================
+
+Sidebar: Dashboard, New Booking, Reservations, Rooms, Customers,
+Payments.
+
+Form fields and validation: 1. Guest Name - Required, 3-40 characters.
+2. Email - Valid email. 3. Phone - Exactly 10 digits. 4. ID Proof Type -
+Required dropdown. 5. ID Number - Required, validate according to
+selected ID type. 6. Room Type - Required. 7. Check-in Date - Required,
+today or future. 8. Check-out Date - Must be after check-in. 9. Adults -
+Integer, minimum 1. 10. Children - Integer, minimum 0. 11. Number of
+Rooms - Integer, minimum 1. 12. Payment Method - Required.
+
+Extra functionality: - Calculate number of nights. - Calculate booking
+amount. - Check room availability before confirming. - Manage booking
+status.
+
+============================================================ TASK 08:
+ONLINE COURSE ENROLLMENT FORM
+============================================================
+
+Sidebar: Dashboard, Add Enrollment, Students, Courses, Instructors,
+Payments.
+
+Form fields and validation: 1. Student Name - Required, 3-40 characters.
+2. Email - Valid email. 3. Phone - Exactly 10 digits. 4. Course -
+Required dropdown. 5. Learning Mode - Online/Offline. 6. Qualification -
+Required. 7. Skills - Minimum 1 selection. 8. Course Duration -
+Required. 9. Fees - Positive number. 10. Payment Method - Required. 11.
+Transaction ID - Required when online payment is selected. 12.
+Enrollment Date - Required.
+
+Extra functionality: - Conditional validation based on learning mode. -
+Conditional validation based on payment method. - Student enrollment
+management. - Course-wise enrollment reports.
+
+============================================================ TASK 09:
+CUSTOMER ADDRESS AND ORDER FORM
+============================================================
+
+Sidebar: Dashboard, Add Customer, Customers, Add Order, Orders,
+Delivery, Reports.
+
+Form fields and validation: 1. Customer Name - Required, 3-40
+characters. 2. Email - Valid email. 3. Phone - Exactly 10 digits. 4.
+Alternate Phone - Optional, exactly 10 digits if entered. 5. House
+Number - Required. 6. Street - Required, 3-80 characters. 7. City -
+Required. 8. State - Required dropdown. 9. PIN Code - Exactly 6 digits.
+10. Address Type - Home/Office. 11. Product - Required. 12. Quantity -
+Integer, minimum 1. 13. Payment Method - Required.
+
+Extra functionality: - Calculate order total. - Calculate shipping
+charge. - Calculate grand total. - Manage delivery and order status. -
+Search and filter orders.
+
+============================================================ TASK 10:
+COMPLETE EMPLOYEE MANAGEMENT SYSTEM FORM
+============================================================
+
+Sidebar: Dashboard, Add Employee, Employee List, Departments,
+Attendance, Leave Requests, Payroll, Reports, Settings.
+
+Form fields and validation: 1. Employee Name - Required, 3-40
+characters. 2. Employee ID - Required, unique. 3. Email - Valid email,
+unique. 4. Phone - Exactly 10 digits. 5. Password - Strong password. 6.
+Confirm Password - Must match. 7. Gender - Required. 8. Date of Birth -
+Valid date, age 18-60. 9. Department - Required. 10. Designation -
+Required. 11. Joining Date - Required, valid date. 12. Salary - Positive
+number. 13. Skills - Minimum 2 selections. 14. Profile Image - JPG/PNG,
+maximum 2 MB. 15. Documents - PDF, maximum 5 MB each. 16. Status -
+Active/Inactive. 17. Address - Required, minimum 10 characters.
+
+Extra functionality: - Full CRUD operations. - Role-based access. -
+Employee search and filtering. - Dashboard analytics. - Attendance and
+leave management. - Payroll management.
+
+============================================================ COMMON
+TECHNICAL REQUIREMENTS
+============================================================
+
+Frontend: - React.js - React Hook Form - Yup - Bootstrap 5 - React
+Router DOM - Axios
+
+Backend: - Node.js - Express.js - MongoDB - Mongoose
+
+COMMON DASHBOARD REQUIREMENTS
+
+Every project must include: 1. Sidebar with working navigation. 2. Top
+navbar with profile and logout. 3. Four or more dashboard statistics
+cards. 4. Add and Edit forms. 5. Data table with pagination. 6. Search
+and filter options. 7. Delete confirmation modal. 8. Success and error
+toast notifications. 9. Responsive mobile layout. 10. Proper loading and
+empty states.
+
+SUGGESTED FOLDER STRUCTURE
+
+project/ | |– frontend/ | |– src/ | |– components/ | | |– Sidebar.jsx |
+| |– Navbar.jsx | | |– DashboardCard.jsx | |– pages/ | |– forms/ | |–
+validation/ | |– services/ | |– App.jsx | |– backend/ |– models/ |–
+controllers/ |– routes/ |– middleware/ |– server.js
+
+IMPORTANT STUDENT INSTRUCTIONS
+
+1.  Complete all 10 projects separately.
+2.  Use proper frontend and backend folder structures.
+3.  Maintain suitable MongoDB collections for each module.
+4.  Test all validation rules with valid and invalid inputs.
+5.  Test APIs using Postman.
+6.  Validate all data on both frontend and backend.
+7.  Never save invalid data to MongoDB.
+8.  Use proper error handling.
+9.  Submit screenshots of forms, validation errors, tables and
+    dashboards.
+10. Upload all projects to GitHub.
+11. Provide the GitHub repository link.
+12. Keep the code clean, readable and reusable.
+
+SUBMISSION CHECKLIST
+
+[ ] Student Registration Form [ ] Employee Registration Form [ ] User
+Signup and Login Form [ ] Job Application Form [ ] Product Management
+Form [ ] Hospital Patient Registration Form [ ] Hotel Room Booking Form
+[ ] Online Course Enrollment Form [ ] Customer Address and Order Form [
+] Complete Employee Management System
+
+FINAL OBJECTIVE
+
+Students should be able to independently develop a complete full-stack
+admin dashboard with professional UI, advanced form validation, secure
+backend APIs and MongoDB CRUD functionality.
