@@ -1,1 +1,386 @@
+MONGODB + NODE.JS AUTHENTICATION
+10 PRACTICE TASKS FOR STUDENTS
 
+TOPIC:
+Register and Login Authentication API using Node.js, Express.js, MongoDB,
+Mongoose, bcrypt and JWT.
+
+OBJECTIVE:
+Create 10 different authentication projects. Each project must have a
+different MongoDB database name, schema name, model name, field names
+and router endpoints.
+
+COMMON REQUIREMENTS FOR ALL 10 TASKS:
+1. Use Node.js and Express.js.
+2. Use MongoDB with Mongoose.
+3. Follow the MVC folder structure.
+4. Use bcrypt to hash passwords.
+5. Use jsonwebtoken (JWT) to generate authentication tokens.
+6. Store PORT, MONGO_DB_URL and JWT_SECRET in the .env file.
+7. Use POST method for Register and Login APIs.
+8. Validate all required fields.
+9. Check whether the email already exists before registration.
+10. Compare the entered password with the hashed password during login.
+11. Never return the hashed password in API responses.
+12. Each project must contain ONLY Register and Login APIs.
+
+------------------------------------------------------------
+TASK 1: STUDENT AUTHENTICATION API
+------------------------------------------------------------
+
+Database Name: studentDB
+Schema Name: studentSchema
+Model Name: studentModel
+Router File: student.router.js
+
+MongoDB Schema Fields:
+- studentName: String
+- studentEmail: String
+- studentPhone: String
+- studentPassword: String
+- course: String
+
+Requirements:
+1. Create studentSchema and studentModel.
+2. Create student.controller.js and student.router.js.
+3. Implement Student Register API.
+4. Implement Student Login API.
+5. Check duplicate student email.
+6. Hash the password before saving.
+
+API Endpoints:
+POST /student/register
+POST /student/login
+
+------------------------------------------------------------
+TASK 2: EMPLOYEE AUTHENTICATION API
+------------------------------------------------------------
+
+Database Name: employeeDB
+Schema Name: employeeSchema
+Model Name: employeeModel
+Router File: employee.router.js
+
+MongoDB Schema Fields:
+- employeeName: String
+- employeeEmail: String
+- employeePhone: String
+- employeePassword: String
+- department: String
+- salary: Number
+
+Requirements:
+1. Create employeeSchema and employeeModel.
+2. Implement Employee Register API.
+3. Implement Employee Login API.
+4. Check duplicate employee email.
+5. Hash employee password before saving.
+6. Generate JWT after successful login.
+
+API Endpoints:
+POST /employee/register
+POST /employee/login
+
+------------------------------------------------------------
+TASK 3: ADMIN AUTHENTICATION API
+------------------------------------------------------------
+
+Database Name: adminDB
+Schema Name: adminSchema
+Model Name: adminModel
+Router File: admin.router.js
+
+MongoDB Schema Fields:
+- adminName: String
+- adminEmail: String
+- adminPassword: String
+- role: String
+- permissions: Array of Strings
+
+Requirements:
+1. Create adminSchema and adminModel.
+2. Implement Admin Register API.
+3. Implement Admin Login API.
+4. Store multiple permissions in an array.
+5. Check duplicate admin email.
+6. Generate JWT after successful login.
+
+API Endpoints:
+POST /admin/register
+POST /admin/login
+
+------------------------------------------------------------
+TASK 4: CUSTOMER AUTHENTICATION API
+------------------------------------------------------------
+
+Database Name: customerDB
+Schema Name: customerSchema
+Model Name: customerModel
+Router File: customer.router.js
+
+MongoDB Schema Fields:
+- customerName: String
+- customerEmail: String
+- mobileNumber: String
+- customerPassword: String
+- address: String
+- city: String
+
+Requirements:
+1. Create customerSchema and customerModel.
+2. Implement Customer Register API.
+3. Implement Customer Login API.
+4. Validate customer email and mobile number.
+5. Prevent duplicate customer registration.
+6. Hash password before saving.
+
+API Endpoints:
+POST /customer/register
+POST /customer/login
+
+------------------------------------------------------------
+TASK 5: TEACHER AUTHENTICATION API
+------------------------------------------------------------
+
+Database Name: teacherDB
+Schema Name: teacherSchema
+Model Name: teacherModel
+Router File: teacher.router.js
+
+MongoDB Schema Fields:
+- teacherName: String
+- teacherEmail: String
+- contactNumber: String
+- teacherPassword: String
+- subject: String
+- experience: Number
+
+Requirements:
+1. Create teacherSchema and teacherModel.
+2. Implement Teacher Register API.
+3. Implement Teacher Login API.
+4. Validate teacher information.
+5. Check duplicate teacher email.
+6. Generate JWT after successful login.
+
+API Endpoints:
+POST /teacher/register
+POST /teacher/login
+
+------------------------------------------------------------
+TASK 6: DOCTOR AUTHENTICATION API
+------------------------------------------------------------
+
+Database Name: doctorDB
+Schema Name: doctorSchema
+Model Name: doctorModel
+Router File: doctor.router.js
+
+MongoDB Schema Fields:
+- doctorName: String
+- doctorEmail: String
+- contactNumber: String
+- doctorPassword: String
+- specialization: String
+- qualification: String
+
+Requirements:
+1. Create doctorSchema and doctorModel.
+2. Implement Doctor Register API.
+3. Implement Doctor Login API.
+4. Validate doctor email.
+5. Check duplicate doctor email.
+6. Generate JWT after successful login.
+
+API Endpoints:
+POST /doctor/register
+POST /doctor/login
+
+------------------------------------------------------------
+TASK 7: DEVELOPER AUTHENTICATION API
+------------------------------------------------------------
+
+Database Name: developerDB
+Schema Name: developerSchema
+Model Name: developerModel
+Router File: developer.router.js
+
+MongoDB Schema Fields:
+- developerName: String
+- developerEmail: String
+- phoneNumber: String
+- developerPassword: String
+- skills: Array of Strings
+- experience: Number
+
+Requirements:
+1. Create developerSchema and developerModel.
+2. Implement Developer Register API.
+3. Implement Developer Login API.
+4. Store multiple skills using an array.
+5. Check duplicate developer email.
+6. Hash password and generate JWT token.
+
+API Endpoints:
+POST /developer/register
+POST /developer/login
+
+------------------------------------------------------------
+TASK 8: MANAGER AUTHENTICATION API
+------------------------------------------------------------
+
+Database Name: managerDB
+Schema Name: managerSchema
+Model Name: managerModel
+Router File: manager.router.js
+
+MongoDB Schema Fields:
+- managerName: String
+- managerEmail: String
+- managerPhone: String
+- managerPassword: String
+- teamSize: Number
+- location: String
+
+Requirements:
+1. Create managerSchema and managerModel.
+2. Implement Manager Register API.
+3. Implement Manager Login API.
+4. Validate all required fields.
+5. Check duplicate manager email.
+6. Generate JWT after successful login.
+
+API Endpoints:
+POST /manager/register
+POST /manager/login
+
+------------------------------------------------------------
+TASK 9: VENDOR AUTHENTICATION API
+------------------------------------------------------------
+
+Database Name: vendorDB
+Schema Name: vendorSchema
+Model Name: vendorModel
+Router File: vendor.router.js
+
+MongoDB Schema Fields:
+- vendorName: String
+- vendorEmail: String
+- vendorPhone: String
+- vendorPassword: String
+- businessName: String
+- businessType: String
+
+Requirements:
+1. Create vendorSchema and vendorModel.
+2. Implement Vendor Register API.
+3. Implement Vendor Login API.
+4. Check duplicate vendor email.
+5. Validate all required fields.
+6. Generate JWT after successful login.
+
+API Endpoints:
+POST /vendor/register
+POST /vendor/login
+
+------------------------------------------------------------
+TASK 10: MEMBER AUTHENTICATION API
+------------------------------------------------------------
+
+Database Name: memberDB
+Schema Name: memberSchema
+Model Name: memberModel
+Router File: member.router.js
+
+MongoDB Schema Fields:
+- fullName: String
+- emailAddress: String
+- contact: String
+- loginPassword: String
+- membershipType: String
+- membershipDuration: Number
+
+Requirements:
+1. Create memberSchema and memberModel.
+2. Implement Member Register API.
+3. Implement Member Login API.
+4. Validate all required fields.
+5. Check duplicate member email.
+6. Hash password and generate JWT token.
+
+API Endpoints:
+POST /member/register
+POST /member/login
+
+------------------------------------------------------------
+COMMON PROJECT FOLDER STRUCTURE
+------------------------------------------------------------
+
+project/
+|
+|-- config/
+|   |-- db.js
+|
+|-- controller/
+|   |-- auth.controller.js
+|
+|-- model/
+|   |-- model.js
+|
+|-- router/
+|   |-- router.js
+|
+|-- .env
+|-- index.js
+|-- package.json
+|-- package-lock.json
+
+------------------------------------------------------------
+API TESTING REQUIREMENTS
+------------------------------------------------------------
+
+Test the following cases for every project:
+
+1. Register with valid data.
+   Expected: User registered successfully.
+
+2. Register with an already registered email.
+   Expected: User already exists.
+
+3. Register without required fields.
+   Expected: Validation error.
+
+4. Login with the correct password.
+   Expected: Login successful and JWT token returned.
+
+5. Login with an incorrect password.
+   Expected: Invalid password.
+
+6. Login with an unregistered email.
+   Expected: User does not exist.
+
+------------------------------------------------------------
+STUDENT SUBMISSION INSTRUCTIONS
+------------------------------------------------------------
+
+1. Complete all 10 authentication projects.
+2. Use a separate MongoDB database for each project.
+3. Use different schema and model names.
+4. Use the specified field names and data types.
+5. Create separate Register and Login APIs.
+6. Use bcrypt for password hashing.
+7. Use JWT for successful login.
+8. Test all APIs using Postman.
+9. Take screenshots of successful Register and Login APIs.
+10. Upload all project folders to GitHub.
+
+IMPORTANT:
+- Each project must have only two APIs: Register and Login.
+- Do not create Update, Delete, Get All Users or other APIs.
+- Do not store plain-text passwords.
+- Do not return password hashes in API responses.
+- Use environment variables for database connection and JWT secret.
+
+FINAL SUBMISSION:
+Submit 10 different Node.js + MongoDB authentication projects
+with working Register and Login APIs.
