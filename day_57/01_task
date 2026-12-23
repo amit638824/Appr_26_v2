@@ -1,0 +1,58 @@
+Task 1 : Campus Library & Course Catalog Management System
+
+Important Instructions:
+1. Completion of this task is mandatory for all students.
+2. You must strictly use the assigned field names (memberName, campusEmail, mobileNo, portalKey, bookTitle,
+subjectArea, coverPrice, coverImage) across both backend and frontend.
+3. Ensure portalKey is properly hashed with bcrypt and all routes are protected with JWT authentication.
+4. Do not copy code from other students or the original project; submit your own work.
+
+Problem Statement:
+Create a full-stack Member & Course/Book Management System where library members/admins can register, log in,
+and manage courses/books with cover image uploads. 
+The application must support CRUD operations, JWT authentication, form validation, search, and pagination using the alternative field names below.
+
+Field Mapping Reference:
+Member / Admin (User):
+- name     -> memberName
+- email    -> campusEmail
+- phone    -> mobileNo
+- password -> portalKey (hashed with bcrypt)
+
+Course / Book (Product):
+- title    -> bookTitle
+- category -> subjectArea
+- price    -> coverPrice
+- pic      -> coverImage (uploaded via express-fileupload)
+
+Section 1: Backend Development (Node.js + Express + MongoDB)
+1. Create a member registration API accepting memberName, campusEmail, mobileNo, and portalKey.
+2. Check whether campusEmail already exists before registration.
+3. Hash portalKey using bcrypt before saving.
+4. Create a login API (campusEmail, portalKey) and generate a JWT token.
+5. Create authentication middleware to verify JWT tokens and protect write/delete routes.
+6. Create a catalog item schema with bookTitle, subjectArea, coverPrice, and coverImage.
+7. Create an API to add catalog items with coverImage upload using express-fileupload.
+8. Create APIs to fetch, update, and delete catalog items.
+9. Create a pagination API using page and limit query parameters.
+10. Implement search functionality on bookTitle and subjectArea.
+
+Section 2: Frontend Development (React + TypeScript)
+1. Create a Registration page with form validation using React Hook Form and Yup (memberName, campusEmail, mobileNo, portalKey).
+2. Create a Login page and store the JWT token in localStorage.
+3. Create a Navbar and protected Layout.
+4. Create an Add Catalog Item form with coverImage upload using FormData.
+5. Display all catalog items in a Bootstrap table.
+6. Display coverImage thumbnails in the catalog list.
+7. Implement Edit and Delete functionality.
+8. Use Axios to connect frontend APIs.
+9. Implement pagination with Previous and Next buttons.
+10. Add SweetAlert (sweetalert2) notifications for success and error messages.
+
+Section 3: Additional Requirements
+1. Only authenticated users can manage catalog items.
+2. Show appropriate validation messages.
+3. Handle API errors properly.
+4. Maintain a clean and responsive UI.
+5. Redirect users to the login page when their token is invalid or expired.
+
