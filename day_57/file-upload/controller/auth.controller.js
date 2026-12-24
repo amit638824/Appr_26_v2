@@ -106,10 +106,22 @@ export const deleteProduct = async (req, res) => {
 }
 
 export const getPaginationProduct = async (req, res) => {
-    const { page, limit, search } = req.query;
-    const skip = (limit * page) - limit
-    const result = await productModel.find({title:search}).limit(limit).skip(skip)
-   
+    const { page, limit, search = '' } = req.query;
+    const skip = (limit * page) - limit;
+    let filter = {}
+    if (search.trim().length > 0) {
+        filter.title = search
+    }
+    const data = await productModel.find(filter).limit(limit).skip(skip);
+    const totalRecord = await productModel.countDocuments(filter);
+    const totalPage = Math.ceil(totalRecord / limit)
+    const result = {
+        page,
+        limit,
+        totalPage,
+        totalRecord,
+        data
+    }
     res.json({
         success: true,
         code: 200,
