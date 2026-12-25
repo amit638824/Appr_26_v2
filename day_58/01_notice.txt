@@ -1,0 +1,18 @@
+in this your task pevious task
+📢 NOTICE: Complete Your Previous Assigned Task
+All students/interns are hereby informed that you must complete your previously assigned task with proper implementation of all the concepts discussed during training.
+
+Make sure your existing task includes the following:
+1. Authentication: Implement secure registration, login, JWT authentication, token verification, and protected routes/APIs.
+2. Authorization: Implement role-based access control, permission management, and resource ownership checks.
+3. Validation: Apply complete frontend and backend validation to all inputs, request bodies, parameters, and query strings.
+4. Pagination: Implement pagination with page number, limit, total records, total pages, search, filtering, and sorting.
+5. Error Handling: Handle all possible errors with proper HTTP status codes and meaningful messages.
+6. Security: Follow secure coding practices and prevent unauthorized access and invalid requests.
+7. API Testing: Test all APIs properly using Postman, including success, failure, and unauthorized scenarios.
+8. Code Quality: Maintain proper project structure, reusable functions, middleware, and clean coding practices.
+Important: Do not create a new task or project. You have to complete your previously assigned task by implementing all the above concepts wherever applicable.
+
+Your task should be fully functional, properly validated, secure, and follow industry-level development standards.
+
+Make sure no concept is left incomplete.
