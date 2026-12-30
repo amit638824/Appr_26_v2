@@ -1,0 +1,255 @@
+================================================================================
+                 NEXT.JS PRACTICE TASKS — 50 EASY FRONTEND QUESTIONS
+                    TOPIC: useParams, useSearchParams, usePathname,
+                              and useQuery
+================================================================================
+
+LEVEL: Beginner
+WORK TYPE: Frontend Only — No API and No Backend
+
+INSTRUCTIONS
+------------
+1. Complete all 50 tasks in Next.js using the App Router.
+2. Use simple pages and components. Keep the code easy to understand.
+3. Do not use any API, database, or backend.
+4. Use only frontend routes, URL values, and local static data.
+5. Add "use client" at the top of a component when a client hook is used.
+6. Use simple headings and paragraphs to display the results.
+7. Test each task by opening the given URL in the browser.
+8. Complete the tasks one by one. Do not combine all tasks into one page.
+
+IMPORTANT
+---------
+- useParams() reads values from dynamic route segments such as [id].
+- useSearchParams() reads query string values such as ?name=Rahul.
+- usePathname() reads the current URL path.
+- useQuery() is from TanStack Query. For these exercises, its queryFn must
+  return local static data. Do not fetch data from an API.
+
+
+================================================================================
+SECTION 1: useParams()
+================================================================================
+
+Topic: Reading Dynamic Route Values
+
+Task 01
+Create a dynamic route /user/[id]. Open /user/10 and display the user ID.
+
+Task 02
+Create a dynamic route /student/[name]. Open /student/Rahul and display
+the student name.
+
+Task 03
+Create a dynamic route /product/[id]. Open /product/5 and display the
+product ID.
+
+Task 04
+Create a dynamic route /city/[name]. Open /city/Lucknow and display the
+city name.
+
+Task 05
+Create a dynamic route /teacher/[name]. Open /teacher/Amit and display
+the teacher name.
+
+Task 06
+Create a dynamic route /course/[id]. Open /course/101 and display the
+course ID.
+
+Task 07
+Create a dynamic route /book/[name]. Open /book/JavaScript and display
+the book name.
+
+Task 08
+Create a dynamic route /movie/[name]. Open /movie/Pathaan and display
+the movie name.
+
+Task 09
+Create a dynamic route /employee/[id]. Open /employee/25 and display
+the employee ID.
+
+Task 10
+Create a dynamic route /mobile/[brand]. Open /mobile/Samsung and display
+the mobile brand.
+
+Task 11
+Create a dynamic route /shop/[name]. Open /shop/TechShop and display
+the shop name.
+
+Task 12
+Create a dynamic route /user/[name]/[age]. Open /user/Rahul/20 and
+display both the name and age.
+
+Task 13
+Create a dynamic route /product/[category]/[id]. Open
+/product/mobile/12 and display the category and product ID.
+
+
+================================================================================
+SECTION 2: useSearchParams()
+================================================================================
+
+Topic: Reading Query String Values from the URL
+
+Task 14
+Open /profile?name=Rahul. Use useSearchParams() to display the name.
+
+Task 15
+Open /student?age=20. Get the age from the URL and display it.
+
+Task 16
+Open /user?city=Lucknow. Get the city from the URL and display it.
+
+Task 17
+Open /course?course=React. Get the course name and display it.
+
+Task 18
+Open /product?color=Red. Get the color and display it.
+
+Task 19
+Open /product?price=500. Get the price and display it.
+
+Task 20
+Open /profile?name=Amit&city=Kanpur. Get and display both name and city.
+
+Task 21
+Open /student?name=Riya&age=19. Get and display the student name and age.
+
+Task 22
+Open /search?keyword=JavaScript. Get the keyword and display it.
+
+Task 23
+Open /result?subject=English. Get the subject and display it.
+
+Task 24
+Create two links:
+- /profile?name=Rahul
+- /profile?name=Amit
+When a link is opened, display the name from the URL.
+
+Task 25
+Create three links for Lucknow, Kanpur, and Delhi. Each link should open
+the same page with a different city query value. Display the selected city.
+
+Task 26
+Open /details?name=Rohit&course=NextJS&age=21. Get and display all
+three values.
+
+
+================================================================================
+SECTION 3: usePathname()
+================================================================================
+
+Topic: Reading the Current Page Path
+
+Task 27
+Display the current pathname using usePathname().
+
+Task 28
+Create a Home page. Display its current pathname.
+
+Task 29
+Create an About page. Display its current pathname.
+
+Task 30
+Create a Contact page. Display its current pathname.
+
+Task 31
+Create a navbar with Home, About, and Contact links. Display the current
+pathname below the navbar.
+
+Task 32
+Check whether the current pathname is /about. If it is, display
+"About Page".
+
+Task 33
+Check whether the current pathname is /contact. If it is, display
+"Contact Page".
+
+Task 34
+Create links for Home, Services, and Help. Display the current pathname
+when the user opens each page.
+
+Task 35
+Create a simple navbar with Home and Profile links. Use usePathname()
+to change the active link text color.
+
+Task 36
+Create a page with a heading "Current Page". Display the pathname below
+the heading.
+
+
+================================================================================
+SECTION 4: useQuery()
+================================================================================
+
+Topic: Using TanStack Query with Local Static Data
+Note: Do not use fetch(), axios, or any API. Return local data from queryFn.
+
+Task 37
+Create a local array containing three student names. Use useQuery() to
+display all student names.
+
+Task 38
+Create a local array containing three product names. Use useQuery() to
+display all product names.
+
+Task 39
+Create a local array containing three teacher names. Use useQuery() to
+display all teacher names.
+
+Task 40
+Create a local array containing three course names. Use useQuery() to
+display all course names.
+
+Task 41
+Create a local array of three students with name and age. Use useQuery()
+to display each student's name and age.
+
+Task 42
+Create a local array of three products with name and price. Use useQuery()
+to display each product's name and price.
+
+Task 43
+Use useQuery() with a local array of students. Display the total number
+of students.
+
+Task 44
+Use useQuery() with a local array of products. Display the total number
+of products.
+
+Task 45
+Use useQuery() with a local array of subjects. Display all subject names
+inside separate paragraphs.
+
+Task 46
+Use useQuery() to return a local array of five city names. Display all
+five city names.
+
+Task 47
+Use useQuery() with a local array of three employees. Each employee
+should have a name and department. Display both values.
+
+Task 48
+Use useQuery() with a local array of three books. Each book should have
+a title and author. Display the title and author.
+
+Task 49
+Create a button and use the refetch() function from useQuery(). When
+the button is clicked, call refetch() to run the local query again.
+
+Task 50
+Create a simple page that uses useQuery() to return a local array of
+three students. Display the heading "Student List" and show each
+student's name, email, and course.
+
+
+================================================================================
+END OF PRACTICE SHEET
+================================================================================
+
+REMINDER
+--------
+Practice every task yourself. First understand how the URL changes, then
+understand how the selected hook reads the URL value. For useQuery(),
+practice with local static data only. No API or backend
