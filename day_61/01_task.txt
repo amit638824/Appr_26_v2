@@ -1,0 +1,8 @@
+Important Tasks – Vehicle API Schema
+1. Create a userSchema with name, email, phone and password fields.
+2. Create a vehicleSchema with name, brand, model, price, color, fuelType, vehicleNumber and image fields.
+3. Apply required: true validation to all necessary fields.
+4. Make the email field unique in the user schema.
+5. Make the vehicleNumber field unique in the vehicle schema.
+6. Add timestamps: true to both schemas.
+7. Export userModel and vehicleModel from the model file.
